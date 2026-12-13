@@ -1,8 +1,9 @@
 # Welcome to this Organization 👋
 
 **Composite Decomposition** is an open-source organization exploring hard concepts in
-computer science, software engineering, and AI engineering — decomposing them along
-their tensions, then recomposing them with their relationships intact.
+computer science, software engineering, and AI engineering — decomposing them along their 
+tensions, then recomposing them at a higher level — preserving the relationships that 
+make them work.
 
 In the era of AI, generating isolated code fragments or quick answers is trivial. The
 differentiator is systems thinking: understanding how parts relate to the whole, and
@@ -22,9 +23,9 @@ We call this **composite decomposition**: a Hegelian movement of thought in four
 * **Dissection Through Tension** — apply opposing positive and negative forces,
   questioning and testing, to split the concept into its constituent parts and expose
   hidden dependencies. 
-* **The Enriched Return** — recompose the pieces at a higher level, either by placing
-  the original concept in a deeply enriched context or by applying it in a profoundly
-  new way.
+* **The Enriched Return** — recompose the pieces without losing their vital connections,
+  either placing the original concept in a deeply enriched context or applying it in a
+  profoundly new way.
 
 We don't publish shallow tutorials or concrete how-tos. Every deep dive is grounded in
 practice and paired with open-source proofs of concept built in the open.
