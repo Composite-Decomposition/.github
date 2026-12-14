@@ -1,8 +1,8 @@
 # Welcome to this Organization 👋
 
 **Composite Decomposition** is an open-source organization exploring hard concepts in
-computer science, software engineering, and AI engineering — decomposing them along their 
-tensions, then recomposing them at a higher level — preserving the relationships that 
+computer science, software engineering, and AI engineering—decomposing them along their 
+tensions, then recomposing them at a higher level—preserving the relationships that 
 make them work.
 
 In the era of AI, generating isolated code fragments or quick answers is trivial. The
